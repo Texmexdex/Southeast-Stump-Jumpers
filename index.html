@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>South East Stump Jumpers | Conservation Tree Care in Southeast Texas</title>
+    <meta
+      name="description"
+      content="Conservation-focused residential tree care in Southeast Texas: expert pruning, hazardous limb and tree removal, and storm debris cleanup, plus practical guides to native plants, tree health, and invasive species."
+    />
+    <link rel="icon" href="SESJ.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#0c0e0c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="South East Stump Jumpers" />
+    <meta property="og:title" content="South East Stump Jumpers | Conservation Tree Care in Southeast Texas" />
+    <meta property="og:description" content="Conservation-focused residential tree care: pruning, hazardous removal, and storm debris cleanup across Southeast Texas." />
+    <meta property="og:url" content="https://texmexdex.github.io/Southeast-Stump-Jumpers/" />
+    <meta property="og:image" content="https://texmexdex.github.io/Southeast-Stump-Jumpers/Sesj.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LandscapingBusiness",
+        "name": "South East Stump Jumpers",
+        "description": "Conservation-focused residential tree care in Southeast Texas: pruning, hazardous limb and tree removal, and storm debris cleanup.",
+        "email": "dex@sestumpjumpers.com",
+        "url": "https://texmexdex.github.io/Southeast-Stump-Jumpers/",
+        "areaServed": "Highlands, Crosby, Baytown, Dayton, Huffman, and surrounding areas in Southeast Texas",
+        "openingHours": "Mo-Sa 07:00-18:00",
+        "knowsAbout": ["Tree care", "Tree removal", "Storm debris cleanup", "Native plants", "Invasive species"]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Skip to content (a11y) -->
+    <a href="#scroll-stage" class="skip-link">Skip to main content</a>
+
+    <!-- 3D scene canvas (fixed background) -->
+    <canvas id="scene-canvas"></canvas>
+
+    <!-- Loader -->
+    <div id="loader">
+      <div class="logo-mark"></div>
+      <p>Standing by the prairie</p>
+    </div>
+
+    <!-- Top brand bar -->
+    <div class="brand-bar">
+      <a class="logo" href="#top" aria-label="Return to top">
+        <img src="SESJ.svg" alt="South East Stump Jumpers" />
+        <span class="wordmark">South East Stump Jumpers</span>
+      </a>
+      <nav class="nav" aria-label="Page navigation">
+        <a href="index.html" class="active">Prairie</a>
+        <a href="invasives.html">Invasive Trees</a>
+        <a href="tree-health.html">Tree Health</a>
+      </nav>
+    </div>
+
+    <!-- Scroll progress rail -->
+    <div id="progress-rail" aria-hidden="true">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+
+    <!-- Scrollable content stage -->
+    <main id="scroll-stage">
+
+      <!-- =========================================================
+           1. HERO - Ant's eye view in the prairie
+           progress: 0.00 - 0.10
+           ========================================================= -->
+      <section class="hero-stage stage-section" id="top">
+        <div class="card">
+          <span class="title-mark">South East Stump Jumpers</span>
+          <h1>Watch what happens<br/><span class="accent">when it rains.</span></h1>
+          <p class="prompt">Stand in a Texas coastal prairie. Scroll into the storm.</p>
+          <div class="hero-actions">
+            <button type="button" class="play-btn" id="playBtn" aria-label="Auto-play the storm experience">
+              <span class="play-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="play-label">
+                <strong>Play the storm</strong>
+                <small>Sit back. Scroll for you.</small>
+              </span>
+            </button>
+            <span class="scroll-cue">
+              <span>or scroll</span>
+              <span class="arrow"></span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           2. STORM ARRIVES - sky darkens
+           progress: 0.10 - 0.22
+           ========================================================= -->
+      <section class="stage-section">
+        <div class="card left">
+          <span class="eyebrow">A Gulf Storm Builds</span>
+          <h2>The sky we were built for.</h2>
+          <p>
+            Southeast Texas receives more than 50 inches of rain a year, mostly in sudden,
+            violent cloudbursts. Our native coastal prairie evolved to drink these storms in
+            minutes. Our lawns did not.
+          </p>
+          <p>
+            You are watching a Gulf system roll in from the south. The wind picks up.
+            The barometric pressure drops. Something is about to give.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           3. STORM HITS - rain pours
+           progress: 0.22 - 0.40
+           ========================================================= -->
+      <section class="stage-section">
+        <div class="card right">
+          <span class="eyebrow">The Rain Hits</span>
+          <h2>Saint Augustine was never meant for this soil.</h2>
+          <p>
+            Introduced from tropical sandy beach ridges, St. Augustine grass
+            (<em>Stenotaphrum secundatum</em>) has a stoloniferous root system that
+            rarely penetrates more than 2 to 4 inches into heavy Texas clay. It
+            cannot hold the water that is now hammering down on it.
+          </p>
+          <p>
+            Watch what happens next. Look at the ground.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           4. CROSS-SECTION - the underground reveal
+           progress: 0.40 - 0.58
+           ========================================================= -->
+      <section class="stage-section">
+        <div class="card left wide">
+          <span class="eyebrow">Underneath</span>
+          <h2>Two soils. One storm. Watch.</h2>
+          <p>
+            The world has split open. You're looking at a cross-section of the same
+            property, side by side, one foot below the surface.
+          </p>
+          <div class="stat-pair">
+            <div class="stat-cell">
+              <span class="num">9.0 <small style="font-size:0.5em;opacity:0.7;">in/hr</small></span>
+              <div class="lbl">Prairie sponge capacity</div>
+              <p>Deep fibrous roots channel water down past the root zone, where the soil biology holds it.</p>
+            </div>
+            <div class="stat-cell turf">
+              <span class="num">0.5 <small style="font-size:0.5em;opacity:0.7;">in/hr</small></span>
+              <div class="lbl">Turf compaction shed</div>
+              <p>Compacted clay and shallow roots cannot absorb. Water sheets off, into the bayou, into your street, into your foundation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           5. STORM PASSES - native grass thrives
+           progress: 0.58 - 0.68
+           ========================================================= -->
+      <section class="stage-section">
+        <div class="card right">
+          <span class="eyebrow">After the Storm</span>
+          <h2>The native grass drank. The lawn drowned.</h2>
+          <p>
+            Forty-eight hours later. The native prairie is greener than before the rain.
+            Its roots, eight to twelve feet deep, have channeled water into the subsoil,
+            activated dormant fungal networks, and topped off the water table.
+          </p>
+          <p>
+            The St. Augustine lawn next door is brown and soggy. The street at the
+            bottom of the hill is still flooded. The bayou is two feet higher than
+            it should be.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           6. ECOREGIONS - 3-up grid (parallel to gallery context)
+           progress: 0.55 - 0.72
+           ========================================================= -->
+      <section class="stage-section">
+        <div style="width:100%;max-width:1180px;display:flex;flex-direction:column;gap:2rem;">
+          <div class="card center" style="max-width:680px;text-align:center;">
+            <span class="eyebrow">Where We Work</span>
+            <h2>Three ecoregions, one philosophy.</h2>
+            <p>
+              Southeast Texas is a rich convergence of three ecological systems. Each
+              demands a different planting strategy, but the same underlying principle:
+              <strong style="color:var(--brand-gold);">work with the soil, not against it.</strong>
+            </p>
+          </div>
+          <div class="ecogrid">
+            <article class="ecoregion">
+              <span class="badge">Coastal Prairie</span>
+              <h3>Gulf Coast Saline &amp; Clay Prairie</h3>
+              <p>
+                Fire-adapted grassland on heavy vertisol clay. Dominated by tall grasses
+                with deep roots that act as flood sponges, absorbing rainfall and filtering
+                sediment before it reaches waterways.
+              </p>
+              <div class="features">
+                <span><strong>Keystone</strong> Little Bluestem</span>
+                <span><strong>Soil</strong> Heavy black clay</span>
+                <span><strong>Rain capacity</strong> High</span>
+              </div>
+            </article>
+            <article class="ecoregion">
+              <span class="badge">Piney Woods</span>
+              <h3>Pine-Hardwood Forest Transition</h3>
+              <p>
+                Northern SE Texas on acidic, sandy loams. Soaring loblolly pines, oaks,
+                and a shaded understory of shade-tolerant grasses and sedges. Cooler,
+                drier, and more protected from Gulf storms.
+              </p>
+              <div class="features">
+                <span><strong>Keystone</strong> Inland Sea Oats</span>
+                <span><strong>Soil</strong> Acidic sandy loam</span>
+                <span><strong>Rain capacity</strong> Moderate</span>
+              </div>
+            </article>
+            <article class="ecoregion">
+              <span class="badge">Riparian Bayous</span>
+              <h3>Riparian Floodplain Wetlands</h3>
+              <p>
+                The sluggish bayous, creeks, and rivers that drain the region. Stabilized
+                by dense root masses of native sedges, rushes, and moisture-loving grasses
+                that hold wet mud together during rising waters.
+              </p>
+              <div class="features">
+                <span><strong>Keystone</strong> Eastern Gamagrass</span>
+                <span><strong>Soil</strong> Alluvial silt &amp; mud</span>
+                <span><strong>Rain capacity</strong> Extreme</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           7. FORMOSAN TERMITES - the next invasive threat
+           progress: 0.62 - 0.74
+           ========================================================= -->
+      <section class="stage-section termite-stage" id="formosan">
+        <div style="width:100%;max-width:1180px;display:flex;flex-direction:column;gap:2rem;">
+          <div class="card center" style="max-width:760px;text-align:center;border-color:rgba(216, 98, 78, 0.35);">
+            <span class="eyebrow" style="color:#d8624e;">The Silent Invader Under Your Trees</span>
+            <h2>Formosan subterranean termites.</h2>
+            <p>
+              While St. Augustine is failing above ground, an even more destructive
+              invasive is working through the soil beneath your trees. <em>Coptotermes
+              formosanus</em> colonies in Southeast Texas can contain <strong>over
+              a million workers</strong> and consume wood at speeds native termite
+              species cannot match. They are the single most damaging structural
+              pest in the Gulf Coast.
+            </p>
+          </div>
+
+          <div class="termite-grid">
+            <article class="termite-card termite-card--danger">
+              <span class="termite-num">01</span>
+              <h3>Swarm season: April to June</h3>
+              <p>
+                On warm, humid nights in spring and early summer, mature colonies
+                release alates (winged swarmers) by the thousands. They are drawn
+                to bright outdoor lights and can slip indoors through gaps as
+                small as 1/32 of an inch, starting brand new colonies in your
+                walls.
+              </p>
+              <ul class="termite-tips">
+                <li>Switch off porch and floodlights on still, humid nights during swarm season</li>
+                <li>Close blinds so interior light is less visible from outside</li>
+                <li>Seal gaps around doors, weep holes, and utility penetrations</li>
+                <li>Found discarded wings on windowsills? Have the area inspected within days</li>
+              </ul>
+            </article>
+
+            <article class="termite-card">
+              <span class="termite-num">02</span>
+              <h3>What they do to trees</h3>
+              <p>
+                Formosan colonies hollow live oak, pecan, and cedar from the inside.
+                The damage is invisible until the trunk fails under storm wind, often
+                without warning. A tree that looks healthy in March can collapse in
+                July. Routine structural pruning plus a termite-aware inspection
+                program is the only defense.
+              </p>
+              <div class="termite-warning">
+                <strong>Heads up:</strong> a healthy-looking canopy does not mean
+                a sound trunk. Internal galleries can run the full height of a
+                mature oak before any external sign appears.
+              </div>
+            </article>
+
+            <article class="termite-card">
+              <span class="termite-num">03</span>
+              <h3>The mulch myth</h3>
+              <p>
+                <em>"Mulch spread in garden beds attracts termite colonies directly
+                to your house."</em>
+              </p>
+              <p>
+                <strong>Fact:</strong> Termites prefer the moist soil conditions
+                mulch helps create, but wood mulch itself is not a primary colony
+                food source unless it sits in direct contact with your wooden
+                foundation framing. The fix is simple: keep mulch 6 inches away
+                from stucco or siding, and pull it back from the root flare of
+                every tree.
+              </p>
+            </article>
+
+            <article class="termite-card">
+              <span class="termite-num">04</span>
+              <h3>Why we look up before we cut</h3>
+              <p>
+                Every storm-response call we run in Highlands, Crosby, Baytown,
+                Dayton, and Huffman starts with a structural inspection. If the
+                trunk shows signs of internal galleries, we will tell you before
+                we climb. A controlled removal during fair weather is dramatically
+                safer and cheaper than an emergency take-down after a storm
+                splits the tree.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           8. CHEMICAL CYCLE - 6 cards explaining the trap
+           progress: 0.65 - 0.78
+           ========================================================= -->
+      <section class="stage-section">
+        <div style="width:100%;max-width:1180px;display:flex;flex-direction:column;gap:2rem;">
+          <div class="card center" style="max-width:720px;text-align:center;">
+            <span class="eyebrow">The Chemical Cycle</span>
+            <h2>Why the lawn problems keep coming back.</h2>
+            <p>
+              Most lawn problems are self-reinforcing. Each treatment tends to create
+              the conditions for the next one. Understanding the cycle is the first
+              step to stepping out of it, and spending less over time.
+            </p>
+          </div>
+          <div class="cycle-grid">
+            <div class="cycle-step">
+              <span class="num">01</span>
+              <h4>Synthetic nitrogen push</h4>
+              <p>High-nitrogen fertilizer forces rapid watery top-growth with weak cell walls and almost no root development.</p>
+            </div>
+            <div class="cycle-step">
+              <span class="num">02</span>
+              <h4>The insect invitation</h4>
+              <p>Sap-sucking pests like chinch bugs and sod webworms magnetically target weak, nitrogen-rich tissue.</p>
+            </div>
+            <div class="cycle-step">
+              <span class="num">03</span>
+              <h4>Broad-spectrum spray</h4>
+              <p>Synthetic pesticides kill the pests but also wipe out spiders, ladybugs, and predatory mites that kept them in check.</p>
+            </div>
+            <div class="cycle-step">
+              <span class="num">04</span>
+              <h4>Fungal infections bloom</h4>
+              <p>Sterilized soil cannot resist root rot pathogens. Large Patch and Take-All Patch fungi attack the weakened roots.</p>
+            </div>
+            <div class="cycle-step">
+              <span class="num">05</span>
+              <h4>Fungicides &amp; soil starvation</h4>
+              <p>Fungicides destroy beneficial mycorrhizal fungi. Roots lose the ability to absorb micronutrients and phosphorus.</p>
+            </div>
+            <div class="cycle-step">
+              <span class="num">06</span>
+              <h4>Yellowing &amp; repeat</h4>
+              <p>Without soil biology, the grass yellows. The next step sold: more synthetic nitrogen. The cycle resets.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           8. NATIVE GRASS GALLERY - 4 plant cards
+           progress: 0.75 - 0.92
+           ========================================================= -->
+      <section class="gallery-stage stage-section" style="min-height:180vh;">
+        <div class="gallery-intro">
+          <span class="eyebrow" style="color:var(--brand-gold);font-family:var(--font-display);font-style:italic;font-size:0.85rem;letter-spacing:0.18em;text-transform:uppercase;display:inline-block;margin-bottom:0.85rem;">The Native Alternatives</span>
+          <h2>Meet the grasses that built the prairie.</h2>
+          <p>
+            A native grass planting is not messy. It is high-design landscaping,
+            engineered by ten thousand years of evolution. These species hold clay,
+            survive droughts, slow stormwater, and host the foundation of the local
+            food web.
+          </p>
+        </div>
+        <div class="gallery-row">
+          <article class="plant-card">
+            <div class="visual">
+              <svg viewBox="0 0 100 130" xmlns="http://www.w3.org/2000/svg">
+                <line x1="0" y1="125" x2="100" y2="125" stroke="rgba(255, 240, 220, 0.1)" stroke-width="1" />
+                <g>
+                  <path d="M 20 125 Q 18 65 8 25" stroke="#b86237" stroke-width="1.2" fill="none" />
+                  <path d="M 35 125 Q 38 75 30 35" stroke="#a77a42" stroke-width="1.2" fill="none" />
+                  <path d="M 50 125 Q 46 55 40 12" stroke="#b86237" stroke-width="1.5" fill="none" />
+                  <path d="M 65 125 Q 62 70 52 28" stroke="#a77a42" stroke-width="1.2" fill="none" />
+                  <path d="M 80 125 Q 85 80 75 40" stroke="#b86237" stroke-width="1.2" fill="none" />
+                  <path d="M 28 125 Q 25 55 18 18" stroke="#ecc062" stroke-width="1" fill="none" />
+                  <path d="M 42 125 Q 45 65 38 25" stroke="#ecd4ab" stroke-width="1.2" fill="none" />
+                  <path d="M 58 125 Q 60 60 55 20" stroke="#ecc062" stroke-width="1.2" fill="none" />
+                  <path d="M 72 125 Q 70 65 62 22" stroke="#ecd4ab" stroke-width="1" fill="none" />
+                </g>
+              </svg>
+            </div>
+            <h3>Little Bluestem</h3>
+            <p class="botanical">Schizachyrium scoparium</p>
+            <p>Clump-forming prairie grass with blue-green summer blades and coppery-orange winter coloration. The keystone of the Gulf Coast prairie.</p>
+            <div class="data">
+              <div class="row"><span class="k">Root Depth</span><span class="v">6 - 9 ft</span></div>
+              <div class="row"><span class="k">Rain Capture</span><span class="v">High</span></div>
+              <div class="row"><span class="k">Sun</span><span class="v">Full</span></div>
+              <div class="row"><span class="k">Height</span><span class="v">3 - 4 ft</span></div>
+            </div>
+          </article>
+          <article class="plant-card">
+            <div class="visual">
+              <svg viewBox="0 0 100 130" xmlns="http://www.w3.org/2000/svg">
+                <line x1="0" y1="125" x2="100" y2="125" stroke="rgba(255, 240, 220, 0.1)" stroke-width="1" />
+                <g>
+                  <path d="M 30 125 Q 20 90 10 60" stroke="#2e593a" stroke-width="1" fill="none" />
+                  <path d="M 40 125 Q 35 95 22 65" stroke="#2e593a" stroke-width="1" fill="none" />
+                  <path d="M 50 125 Q 50 85 50 55" stroke="#3a6a4a" stroke-width="1" fill="none" />
+                  <path d="M 60 125 Q 65 95 78 65" stroke="#2e593a" stroke-width="1" fill="none" />
+                  <path d="M 70 125 Q 80 90 90 60" stroke="#2e593a" stroke-width="1" fill="none" />
+                </g>
+                <ellipse cx="50" cy="40" rx="35" ry="20" fill="rgba(240, 139, 135, 0.35)" filter="blur(2px)" />
+                <ellipse cx="45" cy="35" rx="20" ry="12" fill="rgba(193, 84, 219, 0.28)" filter="blur(1.5px)" />
+                <path d="M 30 125 Q 35 60 25 25" stroke="#f08b87" stroke-width="0.8" stroke-dasharray="1 1" fill="none" />
+                <path d="M 42 125 Q 45 50 40 18" stroke="#f08b87" stroke-width="0.8" stroke-dasharray="2 1" fill="none" />
+                <path d="M 50 125 Q 50 45 60 20" stroke="#c154db" stroke-width="0.8" stroke-dasharray="1 1" fill="none" />
+                <path d="M 58 125 Q 55 55 75 22" stroke="#f08b87" stroke-width="0.8" stroke-dasharray="2 1" fill="none" />
+                <path d="M 70 125 Q 65 65 85 28" stroke="#c154db" stroke-width="0.8" stroke-dasharray="1 1" fill="none" />
+              </svg>
+            </div>
+            <h3>Gulf Muhly</h3>
+            <p class="botanical">Muhlenbergia capillaris</p>
+            <p>Stunning pink-purple airy seed plumes in the fall. Highly prized for high-end curb appeal, drought hardiness, and structural nesting support.</p>
+            <div class="data">
+              <div class="row"><span class="k">Bloom</span><span class="v">Oct - Nov</span></div>
+              <div class="row"><span class="k">Drought</span><span class="v">Excellent</span></div>
+              <div class="row"><span class="k">Sun</span><span class="v">Full</span></div>
+              <div class="row"><span class="k">Height</span><span class="v">2 - 3 ft</span></div>
+            </div>
+          </article>
+          <article class="plant-card">
+            <div class="visual">
+              <svg viewBox="0 0 100 130" xmlns="http://www.w3.org/2000/svg">
+                <line x1="0" y1="125" x2="100" y2="125" stroke="rgba(255, 240, 220, 0.1)" stroke-width="1" />
+                <g>
+                  <path d="M 35 125 L 42 50" stroke="#2e593a" stroke-width="1.8" fill="none" />
+                  <path d="M 50 125 L 50 40" stroke="#1f3a22" stroke-width="2.4" fill="none" />
+                  <path d="M 65 125 L 58 50" stroke="#2e593a" stroke-width="1.8" fill="none" />
+                  <path d="M 39 80 Q 20 75 10 82" stroke="#2e593a" stroke-width="1.2" fill="none" />
+                  <path d="M 46 65 Q 25 60 15 70" stroke="#2e593a" stroke-width="1.2" fill="none" />
+                  <path d="M 61 80 Q 80 75 90 82" stroke="#2e593a" stroke-width="1.2" fill="none" />
+                  <path d="M 54 65 Q 75 60 85 70" stroke="#2e593a" stroke-width="1.2" fill="none" />
+                </g>
+                <g>
+                  <path d="M 42 50 Q 35 32 25 22" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                  <path d="M 42 50 Q 45 30 42 14" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                  <path d="M 42 50 Q 50 34 58 24" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                  <path d="M 50 40 Q 40 22 32 10" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                  <path d="M 50 40 Q 52 18 50 6" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                  <path d="M 50 40 Q 60 22 68 12" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                </g>
+              </svg>
+            </div>
+            <h3>Switchgrass</h3>
+            <p class="botanical">Panicum virgatum</p>
+            <p>Soaring, architectural screen grass with delicate panicled seed heads. The deep-rooted workhorse for flood absorption and bird food.</p>
+            <div class="data">
+              <div class="row"><span class="k">Root Depth</span><span class="v">10 - 12 ft</span></div>
+              <div class="row"><span class="k">Rain Capture</span><span class="v">Extreme</span></div>
+              <div class="row"><span class="k">Sun</span><span class="v">Full</span></div>
+              <div class="row"><span class="k">Height</span><span class="v">5 - 7 ft</span></div>
+            </div>
+          </article>
+          <article class="plant-card">
+            <div class="visual">
+              <svg viewBox="0 0 100 130" xmlns="http://www.w3.org/2000/svg">
+                <line x1="0" y1="125" x2="100" y2="125" stroke="rgba(255, 240, 220, 0.1)" stroke-width="1" />
+                <g>
+                  <path d="M 30 125 Q 35 70 55 40" stroke="#548b54" stroke-width="1.2" fill="none" />
+                  <path d="M 45 125 Q 50 60 80 38" stroke="#548b54" stroke-width="1.5" fill="none" />
+                </g>
+                <g>
+                  <path d="M 55 40 Q 52 50 50 60" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                  <path d="M 50 60 L 47 55 L 50 53 L 53 55 Z" fill="#a7e084" />
+                  <path d="M 52 53 L 49 48 L 52 46 L 55 48 Z" fill="#a7e084" />
+                </g>
+                <g>
+                  <path d="M 80 38 Q 78 50 74 62" stroke="#ecc062" stroke-width="0.8" fill="none" />
+                  <path d="M 74 62 L 70 58 L 74 55 L 78 58 Z" fill="#ecc062" />
+                  <path d="M 76 55 L 72 50 L 76 47 L 80 50 Z" fill="#ecc062" />
+                  <path d="M 78 47 L 74 42 L 78 39 L 82 42 Z" fill="#ecc062" />
+                </g>
+                <g>
+                  <path d="M 33 95 Q 20 85 8 90" stroke="#548b54" stroke-width="1.2" fill="none" />
+                  <path d="M 38 80 Q 25 70 15 78" stroke="#548b54" stroke-width="1.2" fill="none" />
+                  <path d="M 48 90 Q 65 85 75 92" stroke="#548b54" stroke-width="1.2" fill="none" />
+                  <path d="M 52 75 Q 70 70 82 78" stroke="#548b54" stroke-width="1.2" fill="none" />
+                </g>
+              </svg>
+            </div>
+            <h3>Inland Sea Oats</h3>
+            <p class="botanical">Chasmanthium latifolium</p>
+            <p>Graceful, drooping chevron seed heads that resemble oats over water. Shade tolerant. Ideal for Piney Woods edges and bayou banks.</p>
+            <div class="data">
+              <div class="row"><span class="k">Light</span><span class="v">Shade</span></div>
+              <div class="row"><span class="k">Soil</span><span class="v">Moist</span></div>
+              <div class="row"><span class="k">Spread</span><span class="v">Wide</span></div>
+              <div class="row"><span class="k">Height</span><span class="v">2 - 4 ft</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           9. SERVICES - 3 cards
+           progress: 0.85 - 0.95
+           ========================================================= -->
+      <section class="stage-section" style="min-height:120vh;">
+        <div style="width:100%;max-width:1180px;display:flex;flex-direction:column;gap:2.5rem;align-items:center;">
+          <div class="card center" style="max-width:760px;text-align:center;">
+            <span class="eyebrow">What We Do</span>
+            <h2>Conservation-focused tree care, for the long view.</h2>
+            <p>
+              We're a residential tree care company that puts the health of your
+              trees and the surrounding ecosystem first. From routine pruning to
+              emergency storm response, we work to keep canopies safe, standing,
+              and thriving, removing only what truly has to go.
+            </p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22v-6"/>
+                  <path d="M12 16c-3.3 0-6-2.7-6-6 0-3 2-5.5 6-8 4 2.5 6 5 6 8 0 3.3-2.7 6-6 6Z"/>
+                </svg>
+              </div>
+              <h3>Residential Tree Care</h3>
+              <p>Structural and health pruning, crown thinning, and decay assessment guided by arborist standards, so your trees stay strong, safe, and beautiful for decades.</p>
+            </article>
+            <article class="service-card">
+              <div class="ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10.3 4 2.6 17.5A2 2 0 0 0 4.3 20.5h15.4a2 2 0 0 0 1.7-3L13.7 4a2 2 0 0 0-3.4 0Z"/>
+                  <path d="M12 9v4"/>
+                  <path d="M12 17h.01"/>
+                </svg>
+              </div>
+              <h3>Hazardous Limb &amp; Tree Removal</h3>
+              <p>Safe, careful removal of dangerous limbs and trees that threaten your home, power lines, or family, handled with rigging and precision, not guesswork.</p>
+            </article>
+            <article class="service-card">
+              <div class="ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 8h11a3 3 0 1 0-3-3"/>
+                  <path d="M3 12h15a3 3 0 1 1-3 3"/>
+                  <path d="M3 16h9a2.5 2.5 0 1 1-2.5 2.5"/>
+                </svg>
+              </div>
+              <h3>Storm Debris Cleanup</h3>
+              <p>Fast response after Gulf Coast storms. We clear downed limbs and fallen trees, make hazards safe, and haul off debris so you can get back to normal.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           9. YOUR FIRST STEPS - actionable guide
+           progress: 0.80 - 0.87
+           ========================================================= -->
+      <section class="stage-section steps-stage">
+        <div style="width:100%;max-width:1180px;display:flex;flex-direction:column;gap:2rem;">
+          <div class="card center" style="max-width:720px;text-align:center;">
+            <span class="eyebrow">Your First Steps</span>
+            <h2>Four moves you can make this season.</h2>
+            <p>
+              You do not have to convert your whole yard at once. Start with
+              one corner. Native plants establish fastest in our climate when
+              you give them a head start over the existing turf.
+            </p>
+          </div>
+
+          <ol class="steps-list">
+            <li class="step-card">
+              <div class="step-marker"><span>1</span></div>
+              <div class="step-body">
+                <h3>Pick a strategic zone</h3>
+                <p>Never try to scrape your whole yard at once. Pick a wet drainage ditch, a sunny back fence line, a dry corner, or an area that already struggles with St. Augustine die-off. Start there.</p>
+                <div class="step-time"><strong>When:</strong> any week you have 2 free hours</div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-marker"><span>2</span></div>
+              <div class="step-body">
+                <h3>Solarize or sheet-mulch the turf</h3>
+                <p>Instead of spraying glyphosate, lay thick cardboard overlapping by 6 inches, and cover it with 4 inches of native shredded hardwood mulch. This smothers runners, seeds, and St. Augustine stolons without sterilizing the soil biology.</p>
+                <div class="step-time"><strong>When:</strong> October through February, before spring growth</div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-marker"><span>3</span></div>
+              <div class="step-body">
+                <h3>Plant in dense native layers</h3>
+                <p>Combine a keystone grass (Little Bluestem, Switchgrass, or Gulf Muhly) with a native sedge and 2-3 pioneer wildflowers (Purple Coneflower, Black-Eyed Susan, or Gulf Coast Penstemon). Dense planting mimics native prairie structure and shades out weeds.</p>
+                <div class="step-time"><strong>When:</strong> late winter to early spring, after last frost</div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-marker"><span>4</span></div>
+              <div class="step-body">
+                <h3>Frame it with design cues</h3>
+                <p>Make your new native bed read as <em>intentional</em>. Steel or stone edging, a clean mowed border, a bird bath, or a small &ldquo;Native Plant Habitat&rdquo; sign will keep neighbors and HOAs on your side. A designed native bed looks high-end, not messy.</p>
+                <div class="step-time"><strong>When:</strong> at planting, before the first weeds emerge</div>
+              </div>
+            </li>
+          </ol>
+
+          <div class="card center" style="max-width:720px;text-align:center;background:rgba(184, 98, 55, 0.10);border-color:rgba(184, 98, 55, 0.3);">
+            <h3 style="color:var(--brand-cream);font-family:var(--font-display);font-weight:700;font-size:1.4rem;margin-bottom:0.75rem;">Want help with steps 1 through 4?</h3>
+            <p style="margin-bottom:1.25rem;">
+              We do on-site consultations across Highlands, Crosby, Baytown,
+              Dayton, and Huffman. We will walk your property, identify your
+              soil, sun, and drainage conditions, and hand you a written
+              conversion plan you can execute yourself, or with us.
+            </p>
+            <a class="button primary" href="#contact" style="display:inline-block;padding:0.85rem 1.5rem;background:linear-gradient(135deg, var(--brand-rust) 0%, #d4733e 100%);color:var(--brand-cream);border-radius:12px;text-decoration:none;font-family:var(--font-display);font-weight:700;">Book a Walk-Through</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           10. WHY HOUSTON FLOODS - explicit connection
+           progress: 0.50 - 0.58
+           ========================================================= -->
+      <section class="stage-section houston-stage">
+        <div class="card center huge" style="max-width:840px;text-align:center;">
+          <span class="eyebrow" style="color:#d8624e;">The Cost We All Pay</span>
+          <h2>Houston does not flood by accident.</h2>
+          <p>
+            Hurricane Harvey (2017) dropped <strong>60+ inches of rain</strong> on
+            parts of the Houston metro and flooded <strong>over 150,000 homes</strong>.
+            Tropical Storm Imelda (2019) dropped another 43 inches in 72 hours.
+            Both storms exposed the same pattern: the neighborhoods that flooded
+            worst were the ones with the most turf grass and the fewest native
+            root systems holding the soil open.
+          </p>
+          <p>
+            The St. Augustine lawn on your property is part of that pattern. So
+            is every other lawn in the watershed. The fix is not a bigger storm
+            drain. The fix is what is growing in your yard.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           11. WHY HOMEOWNERS CALL US - trust section
+           progress: 0.86 - 0.92
+           ========================================================= -->
+      <section class="stage-section trust-stage">
+        <div style="width:100%;max-width:1180px;display:flex;flex-direction:column;gap:2rem;">
+          <div class="card center" style="max-width:680px;text-align:center;">
+            <span class="eyebrow">Why Homeowners Choose Us</span>
+            <h2>Local expertise you can actually count on.</h2>
+          </div>
+          <div class="trust-grid">
+            <div class="trust-cell">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <h3>Licensed &amp; Insured</h3>
+              <p>Fully insured crews and professional safety standards on every job, residential or storm response.</p>
+            </div>
+            <div class="trust-cell">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v6"/>
+                  <path d="M12 16v6"/>
+                  <path d="M4.93 4.93l4.24 4.24"/>
+                  <path d="M14.83 14.83l4.24 4.24"/>
+                  <path d="M2 12h6"/>
+                  <path d="M16 12h6"/>
+                  <path d="M4.93 19.07l4.24-4.24"/>
+                  <path d="M14.83 9.17l4.24-4.24"/>
+                </svg>
+              </div>
+              <h3>Conservation-Minded</h3>
+              <p>We preserve healthy trees and ecosystems. Removal is the last resort, not the default. We will tell you when a tree can be saved.</p>
+            </div>
+            <div class="trust-cell">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <h3>Locally Owned</h3>
+              <p>Based in Highlands. Serving the eastern Houston metro from Crosby to Baytown, Huffman to Dayton, and the bayous in between.</p>
+            </div>
+            <div class="trust-cell">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </div>
+              <h3>Satisfaction First</h3>
+              <p>Clear written estimates, tidy job sites, and full debris haul-off every time. If something is not right, we come back.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           12. CONTACT - the form
+           progress: 0.92 - 1.00
+           ========================================================= -->
+      <section class="contact-stage" id="contact">
+        <div class="contact-card">
+          <div class="contact-info">
+            <h2>Plant something that lasts.</h2>
+            <p>
+              Tell us about your trees and what you need, from routine care to a
+              hazardous removal or post-storm cleanup. We'll follow up with a clear,
+              no-pressure estimate.
+            </p>
+            <ul>
+              <li>
+                <span class="lbl">Email</span>
+                <a href="mailto:dex@sestumpjumpers.com">dex@sestumpjumpers.com</a>
+              </li>
+              <li>
+                <span class="lbl">Service Area</span>
+                <span>Highlands, Crosby, Baytown, Dayton, Huffman &amp; surrounding areas</span>
+              </li>
+              <li>
+                <span class="lbl">Hours</span>
+                <span>Mon&ndash;Sat, 7:00am &ndash; 6:00pm</span>
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form" id="quoteForm" action="https://formspree.io/f/your-form-id" method="POST">
+            <div class="field">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" name="name" required placeholder="Jane Homeowner" />
+            </div>
+            <div class="field">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="email" required placeholder="name@domain.com" />
+            </div>
+            <div class="field">
+              <label for="contactPhone">Phone (optional)</label>
+              <input type="tel" id="contactPhone" name="phone" placeholder="(409) 555-0199" />
+            </div>
+            <div class="field">
+              <label for="contactService">What do you need?</label>
+              <select id="contactService" name="service">
+                <option>Residential Tree Care &amp; Pruning</option>
+                <option>Hazardous Limb &amp; Tree Removal</option>
+                <option>Storm Debris Cleanup</option>
+                <option>Native Landscape Consultation</option>
+                <option>Formosan Termite Inspection</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="contactMessage">Tell us about your trees</label>
+              <textarea id="contactMessage" name="message" placeholder="Number and type of trees, what's going on, and what you'd like done."></textarea>
+            </div>
+            <button type="submit" class="submit">Request My Free Estimate</button>
+            <p style="font-size:0.75rem;color:var(--text-tertiary);margin:0;">We'll reply within one business day. No spam, ever.</p>
+          </form>
+        </div>
+      </section>
+
+      <!-- Re-watch the storm CTA -->
+      <section class="stage-section" style="min-height:40vh;padding:3rem 1.5rem;">
+        <div class="card center" style="max-width:520px;text-align:center;background:rgba(20,14,10,0.65);">
+          <span class="eyebrow">Want to see it again?</span>
+          <h2 style="font-size:1.6rem;margin-bottom:1rem;">Replay the storm.</h2>
+          <p style="margin-bottom:1.5rem;">
+            Twenty-two seconds. Scroll for you. Or just scroll back to the top
+            and take it at your own pace.
+          </p>
+          <button type="button" class="replay-btn" id="replayBtn">
+            <span class="replay-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 5V1L7 6l5 5V7c3.3 0 6 2.7 6 6s-2.7 6-6 6-6-2.7-6-6H4c0 4.4 3.6 8 8 8s8-3.6 8-8-3.6-8-8-8z"/></svg>
+            </span>
+            <span>Replay the experience</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="row">
+          <a href="index.html">Prairie</a>
+          <span class="sep"></span>
+          <a href="invasives.html">Invasive Trees</a>
+          <span class="sep"></span>
+          <a href="tree-health.html">Tree Health</a>
+          <span class="sep"></span>
+          <a href="mailto:dex@sestumpjumpers.com">dex@sestumpjumpers.com</a>
+        </div>
+        <p class="legal">
+          &copy; 2026 South East Stump Jumpers. Conservation tree care for Southeast Texas.
+        </p>
+        <p class="legal">
+          Educational information sourced from the Native Plant Society of Texas and Coastal Prairie Conservancy.
+        </p>
+      </footer>
+
+    </main>
+
+    <!-- Back to top button -->
+    <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+        <path d="M12 19V5"/>
+        <path d="M5 12l7-7 7 7"/>
+      </svg>
+    </button>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- App -->
+    <script src="./script.js"></script>
+  </body>
+</html>
